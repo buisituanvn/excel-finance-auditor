@@ -31,6 +31,7 @@ Example output on a 4-workbook CFO financial suite (522 live formulas):
 ### 0. Free Starter ($0+ Pay-What-You-Want): Year-End Bank & Stripe Cutoff Recon Starter
 2-tab macro-free Excel cutoff proof (`0.00` variance check) + 10-step year-end close checklist:
 - Gumroad ($0+ Free / PWYW): https://buisituan.gumroad.com/l/yearend-bank-stripe-recon-starter
+- Ko-fi Instant PayPal ($0+ Free / PWYW): https://ko-fi.com/s/203d3e7783
 
 If you want the complete macro-free Excel workbooks already audited with this CLI (zero circularity, universal Excel/Google Sheets formulas):
 
