@@ -28,6 +28,10 @@ Example output on a 4-workbook CFO financial suite (522 live formulas):
 
 ## Pre-Built, Audited Excel Financial Models & CFO Playbook
 
+### 0. Free Starter ($0+ Pay-What-You-Want): Year-End Bank & Stripe Cutoff Recon Starter
+2-tab macro-free Excel cutoff proof (`0.00` variance check) + 10-step year-end close checklist:
+- Gumroad ($0+ Free / PWYW): https://buisituan.gumroad.com/l/yearend-bank-stripe-recon-starter
+
 If you want the complete macro-free Excel workbooks already audited with this CLI (zero circularity, universal Excel/Google Sheets formulas):
 
 ### 1. Ultimate CFO & Finance Controller Playbook + 4 Excel Models Bundle ($29)
