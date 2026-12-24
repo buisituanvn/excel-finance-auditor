@@ -24,6 +24,18 @@ Example output on a 4-workbook CFO financial suite (522 live formulas):
 [PASS] 04-Corporate-Credit-Risk-Scorecard-IFRS.xlsx (149 live formulas across 3 sheets)
 ```
 
+## Bonus: Pre-Close SQLite Double-Entry Ledger Auditor (`sql_ledger_audit.py`)
+Zero-dependency Python + SQLite script (integer cents, no float drift) that flags four pre-close defects before month-end close:
+- Unbalanced journal batches (`SUM(debit_cents) != SUM(credit_cents)`)
+- Duplicate vendor bills posted within a configurable day window under different invoice references
+- Bank-to-ledger cutoff drift (deposits in transit, unbooked bank fees, late-booked wires)
+- Orphan journal lines referencing missing headers
+
+```bash
+python sql_ledger_audit.py --demo --period-end 2026-12-31
+python -m unittest test_audit_excel.py test_sql_ledger_audit.py
+```
+
 ---
 
 ## Pre-Built, Audited Excel Financial Models & CFO Playbook
